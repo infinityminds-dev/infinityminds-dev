@@ -1,3 +1,22 @@
+
+<h1 align="center">INFINITYMinds</h1>
+
+<p align="center">
+  <a href="https://infinityminds.vercel.app/">
+    <img src="https://img.shields.io/badge/INFINITYMinds-000000?style=for-the-badge&labelColor=000000" alt="INFINITYMinds Official Website" />
+  </a>
+</p>
+
+<p align="center">
+  INFINITYMinds is an independent technology research, development and engineering organisation focused on exploring technological possibilities, investigating real-world problems, and developing practical solutions.
+</p>
+
+<p align="center">
+  The organisation operates across five specialised divisions, covering cybersecurity, game development, research and development, technology development, and artificial intelligence.
+</p>
+
+---
+
 <h1 align="center">💫 About Me</h1>
 
 🔭 **Currently working on:** Building the INFINITYMinds website backend with Node.js. <br>
@@ -11,7 +30,9 @@
 <h2 align="center">🌐 Socials & Links</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/INFINITYMinds-Cyber%20security%20-000000?style=for-the-badge&logo=42&logoColor=white&labelColor=000000" alt="42 badge"/>
+  <a href="https://infinityminds.vercel.app/">
+    <img src="https://img.shields.io/badge/INFINITYMinds-000000?style=for-the-badge&labelColor=000000" alt="INFINITYMinds Official Website"/>
+  </a>
   <a href="https://discord.gg/VyJgWeaJ2">
     <img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
